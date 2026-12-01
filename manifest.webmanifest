@@ -1,0 +1,27 @@
+{
+  "name": "Sayzap — on-device dictation",
+  "short_name": "Sayzap",
+  "description": "Hold a key. Say it. Zap — clean, punctuated text lands right where your cursor is.",
+  "start_url": "/sayzap-site/",
+  "scope": "/sayzap-site/",
+  "display": "browser",
+  "background_color": "#0F0E14",
+  "theme_color": "#7C5CFF",
+  "icons": [
+    {
+      "src": "/sayzap-site/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/sayzap-site/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/sayzap-site/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
